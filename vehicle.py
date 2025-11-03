@@ -4,21 +4,26 @@ class Vehicle:
         self.model = model
 
     def move(self): #→ prints "The vehicle is moving"
-        print ('The vehicle is moving')
+        return ('The vehicle is moving')
 
 
 class Car(Vehicle):
     def move(self):
-        print ('The car drives')
+        return ('The car drives')
 
 
 class Plane(Vehicle):
     def move(self):
-        print ('The plane flies')
+        return ('The plane flies')
 
 
 
-a = Car('Toyota', 'Corola')
-print (a.brand)
-print (a.model)
-a.move()
+a = Car('BYD', 'Seal')
+b = Plane('ATR', 'ATR42')
+c = Car('Toyota', 'Corola')
+vehicle: Vehicle = [a, b, c]
+
+for i in vehicle:
+    print (i.brand, i.model, i.move())
+
+    
